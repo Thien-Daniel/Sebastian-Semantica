@@ -1,0 +1,77 @@
+{
+  "retrieved": "2026-10-29",
+  "purpose": "Scene 1 greeting fonts; original font families and weight, official text-subset output unchanged; CSS family aliases scoped to greeting container only.",
+  "fontFormat": "WOFF2",
+  "fontWeight": 900,
+  "fontStyle": "normal",
+  "fontDisplay": "block",
+  "embeddedCssBytes": 31422,
+  "sources": [
+    {
+      "family": "Inter",
+      "alias": "Semantica Intro Latin",
+      "lang": "",
+      "text": "Hello Xin chào Bonjour ¡Hola! Ciao Hallo Olá Привет Γεια σου Merhaba Hej Hoi Cześć Halo Kumusta Hei Ahoj Szia Salut Привіт Jambo Aloha Kia ora Dia duit Sawubona",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Inter%3Awght%40900&text=Hello+Xin+ch%C3%A0o+Bonjour+%C2%A1Hola%21+Ciao+Hallo+Ol%C3%A1+%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82+%CE%93%CE%B5%CE%B9%CE%B1+%CF%83%CE%BF%CF%85+Merhaba+Hej+Hoi+Cze%C5%9B%C4%87+Halo+Kumusta+Hei+Ahoj+Szia+Salut+%D0%9F%D1%80%D0%B8%D0%B2%D1%96%D1%82+Jambo+Aloha+Kia+ora+Dia+duit+Sawubona&display=block",
+      "fontSource": "https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuBWYMZ1zFrSguq6WOnXFU8wHYDVn0UtNHJBRaEtsGYavwrgN_WdYXqc0wRmDtMxtIZ0lsYgsC5_q58Zf7y-UhabrM_MWElF2m9JPTcXsheR4Jiz1WvXnp9Omlf5XBQM6ctK83B-FQF11hVwRWODP21dwPcOVjANJnLxVhdjh3Ltifquf5N1MAZeUDrAlHaEuY1eIrI83uVtSxUW_7nCQ1mQjGA&skey=c491285d6722e4fa&v=v20",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+      "fontBytes": 5492,
+      "fontSha256": "b04afef2955b044a5ff85e29932649c1a66563c7868f190b67f804e67fde3c80"
+    },
+    {
+      "family": "Noto Sans Thai",
+      "alias": "Semantica Intro Thai",
+      "lang": "th",
+      "text": "สวัสดี",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Noto+Sans+Thai%3Awght%40900&text=%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B5&display=block",
+      "fontSource": "https://fonts.gstatic.com/l/font?kit=iJWnBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcd1MKVQt_So_9CdUz1qpzRmSvNKQZnUkHKL7jFp4sPdHA&skey=7ac9f1f92e52f11b&v=v29",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansthai/OFL.txt",
+      "fontBytes": 1172,
+      "fontSha256": "aa54c83befb0f17930aef9bee23f25f618c6b538f306da37dde6d353688c7753"
+    },
+    {
+      "family": "Noto Sans SC",
+      "alias": "Semantica Intro SC",
+      "lang": "zh",
+      "text": "你好",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC%3Awght%40900&text=%E4%BD%A0%E5%A5%BD&display=block",
+      "fontSource": "https://fonts.gstatic.com/l/font?kit=k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG3bCnYlVbhBuXJXsTQ&skey=cf0bb10b5602fdc3&v=v41",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt",
+      "fontBytes": 1344,
+      "fontSha256": "59d185b30b4b33f9dcd9d2c8ba20346c9defb9ad25ee338d077ad955478c6af1"
+    },
+    {
+      "family": "Noto Sans JP",
+      "alias": "Semantica Intro JP",
+      "lang": "ja",
+      "text": "こんにちは",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP%3Awght%40900&text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF&display=block",
+      "fontSource": "https://fonts.gstatic.com/l/font?kit=-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFLgk757A2Ve-KyMWwF3n7kTMj7-Szw&skey=72472b0eb8793570&v=v57",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/OFL.txt",
+      "fontBytes": 2416,
+      "fontSha256": "68e684a84ead5da8bbf21556565af7e5d8b2dda176cdf304fe4bdb407118ea84"
+    },
+    {
+      "family": "Noto Sans KR",
+      "alias": "Semantica Intro KR",
+      "lang": "ko",
+      "text": "안녕하세요",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR%3Awght%40900&text=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94&display=block",
+      "fontSource": "https://fonts.gstatic.com/l/font?kit=PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzkM1eLHyWnfB4WIZ5N2pM8V2QC8drTyaGLZZd6yDxdMGU4S1lZmi_ej1K_8J4EcJLKd5rig3938l-qN08nigm7CWqFddyaatOEcgO_KQh7ymxDJfgpRF5CLdSD3A0GqxA9cFU2lVS48oq2WNR3Cv-dGGfgWDPJj7qwshqa1ZXtzxnaP5NhO1VLkp_pUlf2gQQdE9tcPobB8jNkPY3B2NKLxdEMYQnsunsevmzVHLC-jIqgiNxbw&skey=87e7ee645936e2c7&v=v40",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskr/OFL.txt",
+      "fontBytes": 9004,
+      "fontSha256": "ecd0ab04c89d909676b4b8e1dfa5d42d89fe397cd19900498e57984be0c313fb"
+    },
+    {
+      "family": "Noto Sans Devanagari",
+      "alias": "Semantica Intro Devanagari",
+      "lang": "hi",
+      "text": "नमस्ते",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari%3Awght%40900&text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87&display=block",
+      "fontSource": "https://fonts.gstatic.com/l/font?kit=TuGoUUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHn6B2OHjbL_08Ald0iy-UrtrKzXA2_f2YhAkub5kfavuNuPg&skey=c202a598b7d2afc7&v=v33",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansdevanagari/OFL.txt",
+      "fontBytes": 1772,
+      "fontSha256": "80a750533b73331e085aebaee90fd2eed2bf632dbeb058bddfda25dfbce62d01"
+    }
+  ]
+}

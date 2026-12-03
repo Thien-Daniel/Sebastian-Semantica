@@ -1,0 +1,35 @@
+{
+  "name": "semantica-workspace",
+  "private": true,
+  "version": "2.0.0",
+  "license": "MIT",
+  "homepage": "https://semantice.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thien-Daniel/Sebastian-Semantica.git"
+  },
+  "scripts": {
+    "test": "node tests/claude-ui.mjs",
+    "audit": "node tools/audit-files.mjs",
+    "profile": "node tools/profile.mjs",
+    "preview": "node tools/local-server.mjs",
+    "test:public-rules": "node tests/public-rules.mjs",
+    "check:browser": "node tools/browser-ui.mjs",
+    "check:intro": "node tools/browser-intro.mjs",
+    "check:webkit": "node tools/browser-webkit-intro.mjs",
+    "prepare:public": "npm run build:css && npm run audit && node tools/public-build.mjs",
+    "check:public": "node tools/check-public.mjs",
+    "build:css": "tailwindcss -c tools/tailwind.config.cjs -i tools/tailwind-input.css -o vendor/tailwind.min.css --minify",
+    "check:startup": "node tools/browser-startup.mjs",
+    "check:intro-entrance": "node tools/browser-intro-entrance.mjs",
+    "check:ideographs": "node tools/browser-ideographs.mjs"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "playwright": "^1.62.1",
+    "tailwindcss": "3.4.17"
+  },
+  "dependencies": {
+    "gsap": "3.15.0"
+  }
+}

@@ -1,0 +1,33 @@
+# Semantica · 语义学 v2.0
+
+> Trang giới thiệu và điều hướng tới trợ lý dịch thuật, biên tập và kiểm chứng văn phong trên Gemini và ChatGPT. Trang không gọi AI trực tiếp.
+
+## Dịch thuật đã sẵn sàng
+
+- [Semantica Lite](https://gemini.google.com/gem/1A3uUBy-xG-LkIXlQKlDDe4xG8_Igm4Ub?usp=sharing): Custom Gem trên Gemini, dịch nhanh và bám sát nguyên văn.
+- [Semantica Translator](https://chatgpt.com/g/g-69cfb4a40d3c8191a1f005d446fe6e86-chen-zhong-shan-v1-4-translator): GPT trên ChatGPT, dịch theo ngữ cảnh và giọng văn.
+- [Semantica Heavy Thinking](https://chatgpt.com/g/g-69cfcf0931fc81919dd8eb3e1b2f8510-chen-zhong-shan-v1-1-heavy-thinking): GPT trên ChatGPT, đọc kỹ ẩn dụ, thành ngữ và chơi chữ.
+- Translation Pro và Thinking Ultra: hai plugin đang chờ cập nhật, chưa có liên kết cài đặt.
+
+## Kiểm chứng văn phong
+
+- [Semantica Appraisal](https://gemini.google.com/gem/1Xua6ENo_myyjIC-eYW7DzqOS4qrLGwKp?usp=sharing): thẩm định nội dung và trích dẫn nguồn.
+- [Semantica Impersonal](https://gemini.google.com/gem/1uKCy3dSr7IFRhVzIAfvKDgICPDW8Rd7C?usp=sharing): biên tập để diễn đạt tự nhiên hơn.
+- [Semantipedia](https://gemini.google.com/gem/1q1GtK1GW_4b0bKqaDR_myha2BMKBmpHj?usp=sharing): văn phong bách khoa toàn thư.
+- [Semantica Retrieval](https://gemini.google.com/gem/11EUlHOtGMcjvFPhVXEKCGHbu9XIW7M99?usp=sharing): truy xuất và xác minh văn phong.
+
+## Cách dùng và giới hạn
+
+Chọn công cụ, mở trên nền tảng tương ứng, cung cấp ngữ cảnh rồi gửi văn bản. Giới hạn phụ thuộc tài khoản và chính sách của nền tảng. Demo trên website là dữ liệu minh họa có sẵn, không đo phản hồi AI trực tiếp. Công cụ không bảo đảm phát hiện chính xác tác giả AI hoặc tính đúng đắn tuyệt đối của nội dung.
+
+## Nội dung trang
+
+- [Trang chính](https://semantice.netlify.app/)
+- [Dịch thuật](https://semantice.netlify.app/#options)
+- [Kiểm chứng văn phong](https://semantice.netlify.app/#style-proof)
+- [Hướng dẫn sử dụng](https://semantice.netlify.app/#guide)
+- [So sánh minh họa](https://semantice.netlify.app/#demo)
+- [Lưu ý sử dụng](https://semantice.netlify.app/#notice)
+- [Tri ân](https://semantice.netlify.app/#donate)
+- [Tài liệu đầy đủ cho AI (llms-full.md)](https://semantice.netlify.app/llms-full.md)
+- [Mã nguồn mở trên GitHub (MIT)](https://github.com/Thien-Daniel/Sebastian-Semantica)

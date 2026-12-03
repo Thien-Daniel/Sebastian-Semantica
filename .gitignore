@@ -1,0 +1,11 @@
+node_modules/
+dist/
+backups/
+reports/
+handoff/
+.netlify/
+.env
+.env.*
+*.zip
+*.log
+coursera-syllabus-progress.json
