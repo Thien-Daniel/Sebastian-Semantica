@@ -810,6 +810,115 @@
         .donate-pill.is-main { border-color: color-mix(in srgb, #ff4d6d 55%, transparent); }
         .donate-hint { margin-top: 10px; font-size: 12px; line-height: 1.5; color: var(--ink-3); }
 
+        /* --- Giới thiệu Mini Studio (dưới mục Tri ân) --- */
+        .ms-partner {
+            --ms-ink: #222319; --ms-paper: #F7F6EE; --ms-dark: #24281C; --ms-dot: #97AB2E; --ms-lime: #DDF260;
+            --ms-bg: #F7F6EE; --ms-fg: #222319; --ms-muted: #525644; --ms-accent: #97AB2E;
+            --ms-border: rgba(34,35,25,0.14); --ms-glow: rgba(151,171,46,0.22); --ms-px: 50%; --ms-py: 50%;
+            position: relative; overflow: hidden; isolation: isolate;
+            margin-top: -16px; margin-bottom: 12px; padding: 26px 28px;
+            border-radius: 18px; border: 1px solid var(--ms-border); background: var(--ms-bg); color: var(--ms-fg);
+            display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap;
+            transition: border-color .35s ease, box-shadow .45s ease, transform .35s cubic-bezier(.16,1,.3,1);
+        }
+        html.dark .ms-partner {
+            --ms-bg: linear-gradient(135deg, #1b1f15 0%, #12150e 60%, #181c12 100%);
+            --ms-fg: #F7F6EE; --ms-muted: #b8bfa8; --ms-accent: #DDF260;
+            --ms-border: rgba(221,242,96,0.2); --ms-glow: rgba(221,242,96,0.18);
+        }
+        .ms-partner::before {
+            content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: 0;
+            background: radial-gradient(360px circle at var(--ms-px) var(--ms-py), var(--ms-glow), transparent 65%);
+            transition: opacity .4s ease;
+        }
+        .ms-partner:hover, .ms-partner:focus-within {
+            border-color: var(--ms-accent);
+            box-shadow: 0 18px 46px -24px var(--ms-glow), 0 0 0 1px color-mix(in srgb, var(--ms-accent) 26%, transparent);
+        }
+        .ms-partner:hover::before, .ms-partner:focus-within::before { opacity: 1; }
+        .ms-partner-motif {
+            position: absolute; right: -26px; top: 0; bottom: 0; margin: auto 0; transform: rotate(-10deg);
+            width: 196px; height: 196px; opacity: 0.13; pointer-events: none; z-index: 0;
+            border-radius: 20px; filter: saturate(0.95);
+            transition: transform .55s cubic-bezier(.16,1,.3,1), opacity .4s ease;
+        }
+        html.dark .ms-partner-motif { opacity: 0.11; mix-blend-mode: screen; }
+        .ms-partner:hover .ms-partner-motif { opacity: 0.22; transform: rotate(-4deg) scale(1.05); }
+        .ms-partner-body { position: relative; z-index: 1; min-width: 0; flex: 1 1 360px; }
+        .ms-partner-kicker {
+            display: inline-flex; align-items: center; gap: 7px; margin-bottom: 12px;
+            font: 600 10.5px/1 var(--f-mono); letter-spacing: 0.16em; text-transform: uppercase;
+            color: var(--ms-accent);
+        }
+        .ms-partner-kicker::before {
+            content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--ms-accent);
+            box-shadow: 0 0 10px var(--ms-accent);
+        }
+        .ms-logo {
+            display: inline-flex; align-items: center; gap: 0.26em;
+            color: var(--ms-fg); font: 400 clamp(22px, 2.5vw, 28px)/1.06 var(--f-sans);
+            letter-spacing: -0.055em; text-decoration: none; white-space: nowrap;
+        }
+        .ms-logo strong { font-weight: 800; }
+        .ms-mark {
+            --_size: 1.42em; box-sizing: border-box; flex: none;
+            display: inline-grid; grid-template: repeat(2, 1fr) / repeat(2, 1fr);
+            width: var(--_size); height: var(--_size);
+            padding: calc(var(--_size) * 0.09375); gap: calc(var(--_size) * 0.0625);
+            transform: rotate(-8deg); transform-origin: center;
+            transition: transform .45s cubic-bezier(.22,1,.36,1);
+        }
+        .ms-mark > i {
+            display: block; background: var(--ms-fg); border-radius: calc(var(--_size) * 0.0703125);
+            transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease;
+        }
+        .ms-mark > i:last-child { background: var(--ms-accent); border-radius: 50%; }
+        .ms-partner:hover .ms-mark { transform: rotate(0deg) scale(1.06); }
+        .ms-partner:hover .ms-mark > i:last-child { box-shadow: 0 0 14px var(--ms-accent); }
+        .ms-partner-desc { margin-top: 10px; max-width: 58ch; font-size: 14px; line-height: 1.62; color: var(--ms-muted); }
+        .ms-partner-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+        .ms-partner-tags span {
+            padding: 5px 11px; border-radius: 999px; font: 500 11.5px/1.2 var(--f-mono);
+            border: 1px solid var(--ms-border); color: var(--ms-fg);
+            background: color-mix(in srgb, var(--ms-accent) 9%, transparent);
+        }
+        .ms-partner-action { position: relative; z-index: 1; flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+        .ms-partner-cta {
+            position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            min-height: 48px; padding: 12px 22px; border-radius: 13px; text-decoration: none;
+            font: 700 13.5px/1 var(--f-sans); letter-spacing: 0.04em; text-transform: uppercase;
+            background: var(--ms-ink); color: var(--ms-paper); border: 1px solid transparent;
+            box-shadow: 0 10px 26px -14px rgba(34,35,25,0.55);
+            transition: transform .3s cubic-bezier(.16,1,.3,1), box-shadow .35s ease, background-color .3s ease, color .3s ease;
+        }
+        html.dark .ms-partner-cta {
+            background: var(--ms-lime); color: #191c12;
+            box-shadow: 0 10px 30px -14px rgba(221,242,96,0.55);
+        }
+        .ms-partner-cta::after {
+            content: ''; position: absolute; inset: 0; pointer-events: none;
+            background: linear-gradient(110deg, transparent 22%, rgba(255,255,255,0.42) 50%, transparent 78%);
+            transform: translateX(-130%); transition: transform .7s cubic-bezier(.16,1,.3,1);
+        }
+        .ms-partner-cta:hover::after, .ms-partner-cta:focus-visible::after { transform: translateX(130%); }
+        .ms-partner-cta:hover, .ms-partner-cta:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px -12px var(--ms-glow);
+        }
+        .ms-partner-cta .ms-arrow { display: inline-block; transition: transform .3s cubic-bezier(.16,1,.3,1); }
+        .ms-partner-cta:hover .ms-arrow { transform: translate(3px, -3px); }
+        .ms-partner-url { font: 500 11px/1.2 var(--f-mono); color: var(--ms-muted); letter-spacing: 0.03em; }
+        @media (max-width: 767px) {
+            .ms-partner { padding: 22px 18px; gap: 18px; }
+            .ms-partner-action { width: 100%; align-items: stretch; }
+            .ms-partner-cta { width: 100%; }
+            .ms-partner-url { text-align: center; }
+            .ms-partner-motif { width: 136px; height: 136px; right: -28px; top: 24px; transform: rotate(-10deg); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .ms-partner, .ms-partner::before, .ms-partner-motif, .ms-mark, .ms-mark > i, .ms-partner-cta, .ms-partner-cta::after, .ms-partner-cta .ms-arrow { transition: none !important; }
+        }
+
         /* ===== Ô chat minh họa ===== */
         .demo-panel { background: var(--paper); border: 1px solid var(--rule); border-radius: 18px; padding: 28px; }
         .demo-title { font: 800 22px/1.25 var(--f-serif); color: var(--ink); }
@@ -2071,6 +2180,32 @@
                     </div>
                 </div>
             </div>
+
+            <aside id="partner-ministudio" class="ms-partner" aria-labelledby="ms-partner-heading">
+                <img class="ms-partner-motif" src="./mini-studio-motif.svg" alt="" width="196" height="196" loading="lazy" decoding="async" aria-hidden="true">
+                <div class="ms-partner-body">
+                    <span class="ms-partner-kicker">Dự án cùng tác giả · Thiết kế &amp; Dàn trang</span>
+                    <h3 id="ms-partner-heading" class="m-0">
+                        <a class="ms-logo" href="https://ministudiovn.netlify.app/" target="_blank" rel="noopener" aria-label="Mini Studio — Thiết kế Slide thuyết trình, Tiểu luận và Báo cáo">
+                            <span class="ms-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                            <span><strong>Mini</strong> Studio</span>
+                        </a>
+                    </h3>
+                    <p class="ms-partner-desc">Thiết kế slide thuyết trình Canva &amp; PowerPoint (Morph, Quiz) từ 3.000đ/slide, biên tập &amp; dàn trang tiểu luận, báo cáo Word/PDF gọn đẹp. Tạo brief đặt làm nhanh trong 2 phút.</p>
+                    <div class="ms-partner-tags">
+                        <span>Slide Canva &amp; PowerPoint</span>
+                        <span>Morph · Quiz</span>
+                        <span>Tiểu luận Word / PDF</span>
+                    </div>
+                </div>
+                <div class="ms-partner-action">
+                    <a id="ms-partner-cta" class="ms-partner-cta" href="https://ministudiovn.netlify.app/" target="_blank" rel="noopener">
+                        <span>Ghé Mini Studio</span>
+                        <span class="ms-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <span class="ms-partner-url">ministudiovn.netlify.app</span>
+                </div>
+            </aside>
 
             <div class="flex flex-col xl:flex-row justify-between items-start gap-12">
                 <!-- Đã loại bỏ 3 cột dư thừa, chỉ giữ lại Góp ý cải thiện -->
@@ -4300,6 +4435,100 @@ window.__semanticaBootQueue.push(function(){
         document.addEventListener('visibilitychange',sync);
         const classObserver = new MutationObserver(sync); classObserver.observe(root,{attributes:true,attributeFilter:['class']});
         addEventListener('pagehide', () => { disposed = true; preloadObserver.disconnect(); revealObserver.disconnect(); classObserver.disconnect(); if (media) media.revert(); },{once:true});
+    })();
+
+    // Mini Studio partner showcase under Tri an: lazy GSAP entrance + hover choreography.
+    (() => {
+        const card = document.getElementById('partner-ministudio'); if (!card) return;
+        const root = document.documentElement, motion = matchMedia('(prefers-reduced-motion: reduce)'), fine = matchMedia('(hover: hover) and (pointer: fine)');
+        const mark = card.querySelector('.ms-mark'), tiles = card.querySelectorAll('.ms-mark > i'), dot = tiles[3];
+        const motif = card.querySelector('.ms-partner-motif'), cta = card.querySelector('#ms-partner-cta'), arrow = cta?.querySelector('.ms-arrow');
+        let nearby = false, visible = false, completed = false, disposed = false, loading = null, media = null, timeline = null, hoverReady = false;
+        const paused = () => document.hidden || root.classList.contains('is-zooming') || root.classList.contains('theme-switching');
+        function sync() { if (timeline && !completed) { if (visible && !paused()) timeline.play(); else timeline.pause(); } }
+        function loadGSAP() {
+            if (window.gsap) return Promise.resolve(window.gsap);
+            if (loading) return loading;
+            loading = new Promise(resolve => {
+                const existing = document.querySelector('script[src="./vendor/gsap.min.js"]');
+                if (existing) { existing.addEventListener('load', () => resolve(window.gsap || null), {once:true}); existing.addEventListener('error', () => resolve(null), {once:true}); return; }
+                const script = document.createElement('script'); script.async = true; script.setAttribute('src','./vendor/gsap.min.js');
+                script.onload = () => resolve(window.gsap || null); script.onerror = () => resolve(null);
+                document.head.appendChild(script);
+            });
+            return loading;
+        }
+        function bindHover(gsap) {
+            if (hoverReady || !fine.matches || motion.matches) return;
+            hoverReady = true;
+            const moveX = cta ? gsap.quickTo(cta, 'x', {duration:0.35, ease:'power3.out'}) : null;
+            const moveY = cta ? gsap.quickTo(cta, 'y', {duration:0.35, ease:'power3.out'}) : null;
+            let spotRaf = 0, lastE = null;
+            card.addEventListener('pointermove', e => {
+                if (paused() || e.pointerType === 'touch') return;
+                lastE = e;
+                if (!spotRaf) spotRaf = requestAnimationFrame(() => {
+                    spotRaf = 0; if (!lastE) return;
+                    const r = card.getBoundingClientRect();
+                    card.style.setProperty('--ms-px', (lastE.clientX - r.left).toFixed(1) + 'px');
+                    card.style.setProperty('--ms-py', (lastE.clientY - r.top).toFixed(1) + 'px');
+                });
+            }, {passive:true});
+            card.addEventListener('pointerenter', e => {
+                if (paused() || e.pointerType === 'touch') return;
+                if (mark) gsap.to(mark, {rotation:0, scale:1.08, duration:0.45, ease:'back.out(1.8)', overwrite:'auto'});
+                if (dot) gsap.to(dot, {scale:1.2, duration:0.4, ease:'back.out(2.2)', overwrite:'auto'});
+                if (motif) gsap.to(motif, {rotation:-3, scale:1.07, duration:0.55, ease:'power2.out', overwrite:'auto'});
+            });
+            card.addEventListener('pointerleave', () => {
+                if (mark) gsap.to(mark, {rotation:-8, scale:1, duration:0.45, ease:'power3.out', overwrite:'auto'});
+                if (dot) gsap.to(dot, {scale:1, duration:0.35, ease:'power2.out', overwrite:'auto'});
+                if (motif) gsap.to(motif, {rotation:-10, scale:1, duration:0.55, ease:'power2.out', overwrite:'auto'});
+            });
+            if (cta && moveX && moveY) {
+                cta.addEventListener('pointermove', e => {
+                    if (paused() || e.pointerType === 'touch') return;
+                    const r = cta.getBoundingClientRect();
+                    moveX(((e.clientX - r.left) / r.width - 0.5) * 10);
+                    moveY(((e.clientY - r.top) / r.height - 0.5) * 8);
+                }, {passive:true});
+                cta.addEventListener('pointerenter', () => {
+                    if (arrow && !paused()) gsap.to(arrow, {x:4, y:-4, duration:0.28, ease:'power2.out', overwrite:'auto'});
+                });
+                cta.addEventListener('pointerleave', () => {
+                    gsap.to(cta, {x:0, y:0, duration:0.55, ease:'elastic.out(1, 0.55)', overwrite:'auto'});
+                    if (arrow) gsap.to(arrow, {x:0, y:0, duration:0.28, ease:'power2.out', overwrite:'auto'});
+                });
+            }
+        }
+        async function prepare() {
+            if (!nearby || completed || disposed || media || motion.matches) return;
+            const gsap = await loadGSAP();
+            if (!gsap || completed || disposed || media || motion.matches) return;
+            gsap.config({ autoSleep:30 });
+            bindHover(gsap);
+            media = gsap.matchMedia();
+            media.add('(prefers-reduced-motion: no-preference)', () => {
+                if (completed || disposed) return;
+                const local = gsap.timeline({
+                    id:'ministudio-partner-entrance', paused:true,
+                    defaults:{duration:0.65, ease:'power3.out', force3D:false},
+                    onComplete:() => { completed = true; preloadObserver.disconnect(); revealObserver.disconnect(); }
+                });
+                local.fromTo(card, {autoAlpha:0, y:24}, {autoAlpha:1, y:0, clearProps:'transform,opacity,visibility'}, 0)
+                    .fromTo(tiles, {autoAlpha:0, scale:0.45, rotation:-14}, {autoAlpha:1, scale:1, rotation:0, stagger:0.055, ease:'back.out(1.9)', clearProps:'transform,opacity,visibility'}, 0.14)
+                    .fromTo(card.querySelectorAll('.ms-partner-kicker, .ms-partner-desc, .ms-partner-tags span, .ms-partner-cta, .ms-partner-url'), {autoAlpha:0, y:12}, {autoAlpha:1, y:0, stagger:0.05, clearProps:'transform,opacity,visibility'}, 0.22);
+                timeline = local; sync();
+                return () => { local.kill(); if (timeline === local) timeline = null; };
+            }, card);
+        }
+        const preloadObserver = new IntersectionObserver(entries => { nearby = entries[0].isIntersecting; if (nearby) prepare(); }, {rootMargin:'280px 0px'});
+        const revealObserver = new IntersectionObserver(entries => { visible = entries[0].isIntersecting; sync(); }, {rootMargin:'0px 0px -6% 0px', threshold:0.08});
+        preloadObserver.observe(card); revealObserver.observe(card);
+        motion.addEventListener('change', () => { if (!motion.matches) prepare(); });
+        document.addEventListener('visibilitychange', sync);
+        const classObserver = new MutationObserver(sync); classObserver.observe(root, {attributes:true, attributeFilter:['class']});
+        addEventListener('pagehide', () => { disposed = true; preloadObserver.disconnect(); revealObserver.disconnect(); classObserver.disconnect(); if (media) media.revert(); }, {once:true});
     })();
     
 });

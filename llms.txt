@@ -31,3 +31,4 @@ Chọn công cụ, mở trên nền tảng tương ứng, cung cấp ngữ cản
 - [Tri ân](https://semantice.netlify.app/#donate)
 - [Tài liệu đầy đủ cho AI (llms-full.md)](https://semantice.netlify.app/llms-full.md)
 - [Mã nguồn mở trên GitHub (MIT)](https://github.com/Thien-Daniel/Sebastian-Semantica)
+- [Mini Studio — Dự án cùng tác giả (Thiết kế Slide & Tiểu luận)](https://ministudiovn.netlify.app/)
