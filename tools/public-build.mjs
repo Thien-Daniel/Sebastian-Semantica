@@ -17,9 +17,16 @@ export function publicHtml(source,base){
   const imgFile=rawImg.split('/').pop()||'og-banner.png';
   const image=new URL(imgFile,base).href,llms=new URL('llms.txt',base).href;
   const schema={'@context':'https://schema.org','@graph':[
-    {'@type':'WebSite','@id':base+'#website',name:'Semantica',alternateName:['Semantica v2.0','语义学 v2.0','Semantica AI','Trợ lý dịch thuật Semantica'],url:base,inLanguage:'vi-VN'},
-    {'@type':'WebPage','@id':base+'#webpage',url:base,name:'Semantica (语义学 v2.0) — Trợ lý dịch thuật AI & Kiểm chứng văn phong',description:'Semantica (语义学 v2.0): trợ lý dịch thuật AI văn học & chuyên ngành trên Gemini và ChatGPT, cùng 4 công cụ kiểm chứng văn phong.',isPartOf:{'@id':base+'#website'},about:{'@id':base+'#webapp'},primaryImageOfPage:{'@type':'ImageObject',url:image,width:1200,height:630},inLanguage:'vi-VN'},
-    {'@type':'WebApplication','@id':base+'#webapp',name:'Semantica',alternateName:'语义学 v2.0',url:base,image,applicationCategory:'UtilitiesApplication',operatingSystem:'Web',inLanguage:'vi-VN',description:'Bộ trợ lý dịch thuật AI ưu tiên nguyên nghĩa, sắc thái và cách xưng hô trên Gemini và ChatGPT, kèm 4 công cụ kiểm chứng văn phong.',featureList:['Semantica Lite (Gemini Custom Gem dịch nhanh, sát nguyên văn)','Semantica Translator (ChatGPT GPT dịch theo ngữ cảnh và giọng văn)','Semantica Heavy Thinking (ChatGPT GPT phân tích ẩn dụ, thành ngữ, chơi chữ)','Semantica Appraisal (Thẩm định nội dung và trích dẫn nguồn)','Semantica Impersonal (Biên tập diễn đạt tự nhiên)','Semantipedia (Chuẩn hóa văn phong bách khoa toàn thư)','Semantica Retrieval (Truy xuất và xác minh văn phong)'],offers:{'@type':'Offer',price:'0',priceCurrency:'VND'},author:{'@type':'Person',name:'陈重善 (Sebastian)'},isPartOf:{'@id':base+'#website'}}
+    {'@type':'WebSite','@id':base+'#website',name:'Semantica',alternateName:['Semantice','Sema','Semantica 2','Semantica v2.0','语义学 v2.0','Semantica AI','AI dịch truyện Semantica','Trợ lý dịch thuật Semantica'],url:base,inLanguage:'vi-VN'},
+    {'@type':'WebPage','@id':base+'#webpage',url:base,name:'Semantica 2 (Semantice · 语义学 v2.0) — AI Dịch Truyện, Văn Học & Kiểm Chứng Văn Phong',description:'Semantica 2 (Semantice / Sema · 语义学 v2.0): bộ trợ lý AI dịch truyện, tiểu thuyết, văn học & tài liệu chuyên ngành miễn phí trên Gemini và ChatGPT, cùng 4 công cụ kiểm chứng văn phong.',isPartOf:{'@id':base+'#website'},about:{'@id':base+'#webapp'},primaryImageOfPage:{'@type':'ImageObject',url:image,width:1200,height:630},inLanguage:'vi-VN'},
+    {'@type':'WebApplication','@id':base+'#webapp',name:'Semantica',alternateName:['Semantice','Sema','Semantica 2','语义学 v2.0'],url:base,sameAs:['https://github.com/Thien-Daniel/Sebastian-Semantica'],image,applicationCategory:'UtilitiesApplication',operatingSystem:'Web',inLanguage:'vi-VN',keywords:'Semantica, Semantice, Sema, Semantica 2 dịch, AI dịch, AI dịch truyện, dịch tiểu thuyết, dịch văn học, dịch chuyên ngành, Gemini Gem, ChatGPT GPT',description:'Bộ trợ lý AI dịch truyện, tiểu thuyết, văn học và tài liệu chuyên ngành ưu tiên nguyên nghĩa, sắc thái và cách xưng hô trên Gemini và ChatGPT, kèm 4 công cụ kiểm chứng văn phong.',featureList:['Semantica Lite (Gemini Custom Gem AI dịch nhanh chương truyện dài, sát nguyên văn)','Semantica Translator (ChatGPT GPT dịch truyện, tiểu thuyết và văn học theo ngữ cảnh, xưng hô)','Semantica Heavy Thinking (ChatGPT GPT phân tích ẩn dụ, thơ cổ, thành ngữ, chơi chữ)','Semantica Appraisal (Thẩm định nội dung và trích dẫn nguồn)','Semantica Impersonal (Biên tập bản dịch AI diễn đạt tự nhiên hơn)','Semantipedia (Chuẩn hóa văn phong bách khoa toàn thư)','Semantica Retrieval (Truy xuất và xác minh văn phong)'],offers:{'@type':'Offer',price:'0',priceCurrency:'VND'},author:{'@type':'Person',name:'陈重善 (Sebastian)',url:'https://github.com/Thien-Daniel'},isPartOf:{'@id':base+'#website'}},
+    {'@type':'FAQPage','@id':base+'#faq',mainEntity:[
+      {'@type':'Question',name:'Semantica 2 (Semantice / Sema) dùng để AI dịch truyện và tiểu thuyết như thế nào?',acceptedAnswer:{'@type':'Answer',text:'Bạn chỉ cần mở Semantica Lite trên Google Gemini hoặc Translator / Heavy Thinking trên ChatGPT từ trang chủ semantice.netlify.app, dán câu lệnh thiết lập bối cảnh (cổ đại, tiên hiệp, hiện đại, light novel...) và cặp đại từ xưng hô nhân vật, sau đó gửi từng đoạn truyện dưới 3.000 chữ để AI dịch mượt mà, giữ trọn giọng kể mà không bị thô cứng như dịch máy thông thường.'}},
+      {'@type':'Question',name:'Semantica, Semantice và Sema có phải cùng một công cụ dịch AI không?',acceptedAnswer:{'@type':'Answer',text:'Đúng vậy. Semantica (语义学 v2.0, thường gọi tắt là Sema hoặc Semantica 2) đặt trang điều hướng chính thức tại địa chỉ https://semantice.netlify.app/ (Semantice) và mã nguồn mở tại GitHub Sebastian-Semantica.'}},
+      {'@type':'Question',name:'Nên chọn Lite (Gemini) hay Translator / Heavy Thinking (ChatGPT) khi dịch truyện dài kỳ?',acceptedAnswer:{'@type':'Answer',text:'Chọn Semantica Lite trên Gemini khi cần cửa sổ ngữ cảnh lớn, tốc độ nhanh và bám sát nguyên văn cho chương truyện dài. Chọn Translator trên ChatGPT khi ưu tiên lời văn tiểu thuyết uyển chuyển, cảm xúc và đúng xưng hô; chuyển sang Heavy Thinking khi gặp đoạn thơ cổ, chơi chữ, ẩn dụ hoặc thuật ngữ học thuật phức tạp.'}},
+      {'@type':'Question',name:'Semantica 2 dịch có miễn phí không và hỗ trợ những ngôn ngữ nào?',acceptedAnswer:{'@type':'Answer',text:'Semantica hoàn toàn miễn phí và không thu phí trung gian. Các trợ lý hoạt động trực tiếp trên tài khoản Gemini hoặc ChatGPT cá nhân của bạn, hỗ trợ dịch đa chiều Trung – Việt, Anh – Việt, Nhật – Việt, Hàn – Việt và nhiều ngôn ngữ khác cho cả truyện chữ, tiểu thuyết lẫn tài liệu chuyên ngành, y khoa, kỹ thuật.'}},
+      {'@type':'Question',name:'Bốn công cụ Kiểm chứng văn phong (Appraisal, Impersonal, Semantipedia, Retrieval) dùng khi nào?',acceptedAnswer:{'@type':'Answer',text:'Sau khi AI dịch hoặc soạn thảo xong, bạn có thể dùng Semantica Impersonal để chuốt lại câu văn tự nhiên hết mùi máy móc, Appraisal để thẩm định nguồn trích dẫn, Semantipedia để viết theo chuẩn bách khoa khách quan, và Retrieval để rà dấu vết văn phong AI.'}}
+    ]}
   ]};
   let out=source.replace(/(<meta\s+(?:property="og:image(?::secure_url)?"|name="twitter:image")\s+content=")([^"]*)("[^>]*>)/g,(_,a,cur,b)=>{
     const file=(cur||'').split('/').pop()||imgFile;
@@ -40,7 +47,10 @@ export function robotsText(base,training='allow'){
   if(training==='deny')for(const bot of ['GPTBot','ClaudeBot','Google-Extended'])text+=`\nUser-agent: ${bot}\nDisallow: /\n`;
   return text+`\nSitemap: ${new URL('sitemap.xml',base).href}\n`;
 }
-export const sitemapXml=(base,lastmod=new Date().toISOString().slice(0,10))=>`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${escape(normalizeBase(base))}</loc><lastmod>${escape(lastmod)}</lastmod></url></urlset>\n`;
+export const sitemapXml=(base,lastmod=new Date().toISOString().slice(0,10))=>{
+  const norm=normalizeBase(base),og=new URL('og-banner.png',norm).href;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"><url><loc>${escape(norm)}</loc><lastmod>${escape(lastmod)}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>${escape(og)}</image:loc><image:title>Semantica 2 (Semantice · 语义学 v2.0) — AI Dịch Truyện, Văn Học &amp; Kiểm Chứng Văn Phong</image:title><image:caption>Bộ trợ lý AI dịch truyện, tiểu thuyết, văn học &amp; tài liệu chuyên ngành miễn phí trên Gemini và ChatGPT cùng 4 công cụ kiểm chứng văn phong.</image:caption></image:image></url></urlset>\n`;
+};
 export const netlifyHeaders=()=>`/*
   X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
@@ -91,13 +101,22 @@ export const netlifyHeaders=()=>`/*
 `;
 export function readerMarkdown(source,base){
   const window=new Window({settings:{enableCSSFileLoading:false,enableJavaScriptEvaluation:false,enableImageFileLoading:false}});window.document.write(source.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<link\b[^>]*>/gi,''));
-  const paragraphs=['# Semantica · 语义学 v2.0','Trang giới thiệu trợ lý dịch thuật và kiểm chứng văn phong. Demo là minh họa có sẵn; không gọi AI trực tiếp.'];
+  const paragraphs=['# Semantica 2 (Semantice / Sema · 语义学 v2.0)','Trang giới thiệu và điều hướng bộ trợ lý AI dịch truyện, tiểu thuyết, văn học, tài liệu chuyên ngành và kiểm chứng văn phong trên Gemini & ChatGPT. Demo là minh họa có sẵn; không gọi AI trực tiếp.'];
   for(const section of window.document.querySelectorAll('[data-section-label]')){
     paragraphs.push('## '+section.dataset.sectionLabel);
     for(const node of section.querySelectorAll('h2,h3,h4,p,.proof-card > b,.proof-desc,.opt-for,.use-steps li')){
       const text=node.textContent.replace(/\s+/g,' ').trim();if(text)paragraphs.push(text);
     }
     for(const link of section.querySelectorAll('a[href]'))if(/^https?:/.test(link.href))paragraphs.push(`[${link.getAttribute('aria-label')||link.textContent.trim()}](${link.href})`);
+  }
+  const faq=window.document.getElementById('sem-faq');
+  if(faq){
+    paragraphs.push('## Câu hỏi thường gặp (FAQ)');
+    for(const det of faq.querySelectorAll('details')){
+      const q=det.querySelector('summary')?.textContent.replace(/\s+/g,' ').trim();
+      const a=det.querySelector('p')?.textContent.replace(/\s+/g,' ').trim();
+      if(q&&a)paragraphs.push(`### ${q}\n${a}`);
+    }
   }
   paragraphs.push(`[Trang chính](${normalizeBase(base)})`);window.close();return paragraphs.join('\n\n')+'\n';
 }

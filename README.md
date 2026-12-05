@@ -1,6 +1,8 @@
-# 语义学 v2.0 — Semantica
+# 语义学 v2.0 — Semantica 2 (Semantice · Sema)
 
-Website giới thiệu và điều hướng tới các trợ lý dịch thuật Semantica, với giao diện tiếng Việt.
+**Website chính thức:** [https://semantice.netlify.app/](https://semantice.netlify.app/) · **Dự án cùng tác giả:** [Mini Studio (`ministudiovn`) — Thiết kế Slide Đẹp Giá Rẻ & Tiểu luận](https://ministudiovn.netlify.app/)
+
+**Semantica 2** (tên gọi khác: **Semantica**, **Semantice**, **Sema**, **语义学 v2.0**) là cổng điều hướng tiếng Việt tới bộ trợ lý **AI dịch truyện, tiểu thuyết (web novel, light novel), văn học, tài liệu chuyên ngành** và **4 công cụ kiểm chứng văn phong** hoàn toàn miễn phí trên Google Gemini (Custom Gems) và OpenAI ChatGPT (GPTs) — ưu tiên giữ trọn nguyên nghĩa, sắc thái và cách xưng hô nhân vật.
 
 ## Xem tại máy
 

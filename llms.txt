@@ -1,34 +1,35 @@
-# Semantica · 语义学 v2.0
+# Semantica 2 (Semantice / Sema · 语义学 v2.0)
 
-> Trang giới thiệu và điều hướng tới trợ lý dịch thuật, biên tập và kiểm chứng văn phong trên Gemini và ChatGPT. Trang không gọi AI trực tiếp.
+> Trang giới thiệu và điều hướng chính thức (`https://semantice.netlify.app/`, tên gọi khác: `Semantica`, `Semantice`, `Sema`, `Semantica 2`) tới bộ trợ lý **AI dịch truyện, tiểu thuyết (web novel, light novel), văn học, tài liệu chuyên ngành** và **kiểm chứng văn phong** miễn phí trên Google Gemini và OpenAI ChatGPT. Trang không gọi AI trực tiếp và không thu thập dữ liệu hội thoại.
 
-## Dịch thuật đã sẵn sàng
+## AI Dịch thuật đã sẵn sàng (Miễn phí)
 
-- [Semantica Lite](https://gemini.google.com/gem/1A3uUBy-xG-LkIXlQKlDDe4xG8_Igm4Ub?usp=sharing): Custom Gem trên Gemini, dịch nhanh và bám sát nguyên văn.
-- [Semantica Translator](https://chatgpt.com/g/g-69cfb4a40d3c8191a1f005d446fe6e86-chen-zhong-shan-v1-4-translator): GPT trên ChatGPT, dịch theo ngữ cảnh và giọng văn.
-- [Semantica Heavy Thinking](https://chatgpt.com/g/g-69cfcf0931fc81919dd8eb3e1b2f8510-chen-zhong-shan-v1-1-heavy-thinking): GPT trên ChatGPT, đọc kỹ ẩn dụ, thành ngữ và chơi chữ.
+- [Semantica Lite](https://gemini.google.com/gem/1A3uUBy-xG-LkIXlQKlDDe4xG8_Igm4Ub?usp=sharing): Custom Gem trên Gemini — cửa sổ ngữ cảnh lớn, AI dịch nhanh chương truyện dài và tài liệu, bám sát nguyên văn (Trung – Việt, Anh – Việt, Nhật – Việt, Hàn – Việt...).
+- [Semantica Translator](https://chatgpt.com/g/g-69cfb4a40d3c8191a1f005d446fe6e86-chen-zhong-shan-v1-4-translator): GPT trên ChatGPT — AI dịch truyện, tiểu thuyết và văn học mượt mà theo ngữ cảnh, giọng kể và cặp đại từ xưng hô nhân vật.
+- [Semantica Heavy Thinking](https://chatgpt.com/g/g-69cfcf0931fc81919dd8eb3e1b2f8510-chen-zhong-shan-v1-1-heavy-thinking): GPT trên ChatGPT — suy luận nhiều bước cho đoạn thơ cổ, ẩn dụ, thành ngữ, chơi chữ và thuật ngữ học thuật khó.
 - Translation Pro và Thinking Ultra: hai plugin đang chờ cập nhật, chưa có liên kết cài đặt.
 
-## Kiểm chứng văn phong
+## Kiểm chứng & Biên tập văn phong (Custom Gems)
 
 - [Semantica Appraisal](https://gemini.google.com/gem/1Xua6ENo_myyjIC-eYW7DzqOS4qrLGwKp?usp=sharing): thẩm định nội dung và trích dẫn nguồn.
-- [Semantica Impersonal](https://gemini.google.com/gem/1uKCy3dSr7IFRhVzIAfvKDgICPDW8Rd7C?usp=sharing): biên tập để diễn đạt tự nhiên hơn.
-- [Semantipedia](https://gemini.google.com/gem/1q1GtK1GW_4b0bKqaDR_myha2BMKBmpHj?usp=sharing): văn phong bách khoa toàn thư.
-- [Semantica Retrieval](https://gemini.google.com/gem/11EUlHOtGMcjvFPhVXEKCGHbu9XIW7M99?usp=sharing): truy xuất và xác minh văn phong.
+- [Semantica Impersonal](https://gemini.google.com/gem/1uKCy3dSr7IFRhVzIAfvKDgICPDW8Rd7C?usp=sharing): biên tập bản dịch AI để diễn đạt tự nhiên, hết mùi dịch máy.
+- [Semantipedia](https://gemini.google.com/gem/1q1GtK1GW_4b0bKqaDR_myha2BMKBmpHj?usp=sharing): chuẩn hóa văn phong bách khoa toàn thư.
+- [Semantica Retrieval](https://gemini.google.com/gem/11EUlHOtGMcjvFPhVXEKCGHbu9XIW7M99?usp=sharing): truy xuất và xác minh dấu vết văn phong do AI tạo.
 
 ## Cách dùng và giới hạn
 
-Chọn công cụ, mở trên nền tảng tương ứng, cung cấp ngữ cảnh rồi gửi văn bản. Giới hạn phụ thuộc tài khoản và chính sách của nền tảng. Demo trên website là dữ liệu minh họa có sẵn, không đo phản hồi AI trực tiếp. Công cụ không bảo đảm phát hiện chính xác tác giả AI hoặc tính đúng đắn tuyệt đối của nội dung.
+Chọn công cụ phù hợp, mở trên Gemini hoặc ChatGPT, dán câu lệnh thiết lập ngữ cảnh (thời đại, thể loại truyện/tài liệu, văn phong, xưng hô) rồi gửi từng đoạn dưới 3.000 chữ. Giới hạn phụ thuộc tài khoản và chính sách của nền tảng gốc. Demo trên website là dữ liệu minh họa có sẵn, không đo phản hồi AI trực tiếp.
 
-## Nội dung trang
+## Nội dung trang & Liên kết hệ sinh thái
 
-- [Trang chính](https://semantice.netlify.app/)
+- [Trang chính Semantica (Semantice)](https://semantice.netlify.app/)
 - [Dịch thuật](https://semantice.netlify.app/#options)
 - [Kiểm chứng văn phong](https://semantice.netlify.app/#style-proof)
-- [Hướng dẫn sử dụng](https://semantice.netlify.app/#guide)
-- [So sánh minh họa](https://semantice.netlify.app/#demo)
+- [Hướng dẫn sử dụng & Prompt dịch truyện mẫu](https://semantice.netlify.app/#guide)
+- [So sánh minh họa với Model mặc định](https://semantice.netlify.app/#demo)
+- [Câu hỏi thường gặp (FAQ)](https://semantice.netlify.app/#sem-faq)
 - [Lưu ý sử dụng](https://semantice.netlify.app/#notice)
 - [Tri ân](https://semantice.netlify.app/#donate)
 - [Tài liệu đầy đủ cho AI (llms-full.md)](https://semantice.netlify.app/llms-full.md)
 - [Mã nguồn mở trên GitHub (MIT)](https://github.com/Thien-Daniel/Sebastian-Semantica)
-- [Mini Studio — Dự án cùng tác giả (Thiết kế Slide & Tiểu luận)](https://ministudiovn.netlify.app/)
+- [Mini Studio (ministudiovn / ministudio) — Dự án cùng tác giả: Thiết kế Slide Đẹp Giá Rẻ từ 3.000đ (Canva, PowerPoint Morph) & Dàn trang Tiểu luận Word/PDF](https://ministudiovn.netlify.app/)

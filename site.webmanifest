@@ -1,7 +1,7 @@
 {
-  "name": "Semantica (语义学 v2.0) — Trợ lý dịch thuật AI & Kiểm chứng văn phong",
+  "name": "Semantica 2 (Semantice · 语义学 v2.0) — AI Dịch Truyện, Văn Học & Kiểm Chứng Văn Phong",
   "short_name": "Semantica",
-  "description": "Trợ lý dịch thuật văn học, tài liệu chuyên ngành và kiểm chứng văn phong trên Gemini & ChatGPT.",
+  "description": "Semantica 2 (Semantice / Sema): bộ trợ lý AI dịch truyện, tiểu thuyết, văn học, tài liệu chuyên ngành và kiểm chứng văn phong miễn phí trên Gemini & ChatGPT.",
   "lang": "vi-VN",
   "start_url": "/",
   "scope": "/",
