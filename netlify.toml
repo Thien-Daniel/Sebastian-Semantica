@@ -27,6 +27,12 @@
     X-Robots-Tag = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
 
 [[headers]]
+  for = "/ai-dich-truyen.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Robots-Tag = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+
+[[headers]]
   for = "/404.html"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"

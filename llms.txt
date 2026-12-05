@@ -23,6 +23,7 @@ Chọn công cụ phù hợp, mở trên Gemini hoặc ChatGPT, dán câu lệnh
 ## Nội dung trang & Liên kết hệ sinh thái
 
 - [Trang chính Semantica (Semantice)](https://semantice.netlify.app/)
+- [Hướng dẫn chuyên sâu: Cách dùng AI dịch truyện mượt bằng Gemini & ChatGPT + Prompt mẫu](https://semantice.netlify.app/ai-dich-truyen.html)
 - [Dịch thuật](https://semantice.netlify.app/#options)
 - [Kiểm chứng văn phong](https://semantice.netlify.app/#style-proof)
 - [Hướng dẫn sử dụng & Prompt dịch truyện mẫu](https://semantice.netlify.app/#guide)

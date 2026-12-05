@@ -48,8 +48,8 @@ export function robotsText(base,training='allow'){
   return text+`\nSitemap: ${new URL('sitemap.xml',base).href}\n`;
 }
 export const sitemapXml=(base,lastmod=new Date().toISOString().slice(0,10))=>{
-  const norm=normalizeBase(base),og=new URL('og-banner.png',norm).href;
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"><url><loc>${escape(norm)}</loc><lastmod>${escape(lastmod)}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>${escape(og)}</image:loc><image:title>Semantica 2 (Semantice · 语义学 v2.0) — AI Dịch Truyện, Văn Học &amp; Kiểm Chứng Văn Phong</image:title><image:caption>Bộ trợ lý AI dịch truyện, tiểu thuyết, văn học &amp; tài liệu chuyên ngành miễn phí trên Gemini và ChatGPT cùng 4 công cụ kiểm chứng văn phong.</image:caption></image:image></url></urlset>\n`;
+  const norm=normalizeBase(base),og=new URL('og-banner.png',norm).href,guide=new URL('ai-dich-truyen.html',norm).href;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"><url><loc>${escape(norm)}</loc><lastmod>${escape(lastmod)}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>${escape(og)}</image:loc><image:title>Semantica 2 (Semantice · 语义学 v2.0) — AI Dịch Truyện, Văn Học &amp; Kiểm Chứng Văn Phong</image:title><image:caption>Bộ trợ lý AI dịch truyện, tiểu thuyết, văn học &amp; tài liệu chuyên ngành miễn phí trên Gemini và ChatGPT cùng 4 công cụ kiểm chứng văn phong.</image:caption></image:image></url><url><loc>${escape(guide)}</loc><lastmod>${escape(lastmod)}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority><image:image><image:loc>${escape(og)}</image:loc><image:title>Hướng dẫn AI Dịch Truyện Mượt Bằng Gemini &amp; ChatGPT — Semantica 2</image:title><image:caption>Quy trình 4 bước và bộ prompt mẫu giúp AI dịch truyện chữ, tiểu thuyết, light novel sát nghĩa, giữ đúng xưng hô.</image:caption></image:image></url></urlset>\n`;
 };
 export const netlifyHeaders=()=>`/*
   X-Frame-Options: SAMEORIGIN
@@ -61,6 +61,10 @@ export const netlifyHeaders=()=>`/*
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /index.html
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+
+/ai-dich-truyen.html
   Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 

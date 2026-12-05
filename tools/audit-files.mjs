@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),assets=new Set(['index.html','banner.png','og-banner.png','favicon.svg','favicon-48x48.png','icon-192.png','apple-touch-icon.png','site.webmanifest','dmca-validation.html','googled6366f4e056b0370.html','vendor/README.md']);
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),assets=new Set(['index.html','ai-dich-truyen.html','banner.png','og-banner.png','favicon.svg','favicon-48x48.png','icon-192.png','apple-touch-icon.png','site.webmanifest','dmca-validation.html','googled6366f4e056b0370.html','vendor/README.md']);
 function add(value){
   if(!value||/^(?:https?:|data:|blob:|mailto:|#|\/\/)/i.test(value))return;
   const decoded=decodeURIComponent(value);if(decoded.startsWith('#'))return;
